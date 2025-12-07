@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Soundboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mini Soundboard</h1>
+        <div class="controls">
+            <label for="volume">Volume:</label>
+            <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+            <button id="mute-button">🔇 Mute</button>
+        </div>
+
+        <div class="soundboard-grid">
+            <button class="sound-button" data-sound="dog">Dog Bark</button>
+            <button class="sound-button" data-sound="clap">Clap</button>
+            <button class="sound-button" data-sound="pop">Pop</button>
+            <button class="sound-button" data-sound="laugh">Laugh</button>
+            <button class="sound-button" data-sound="ding">Ding</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
